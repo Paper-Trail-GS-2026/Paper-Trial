@@ -70,7 +70,7 @@ O cidadão consulta serviços, analisa os requisitos detalhados com as respectiv
 
 ## Vídeo de Demonstração
 
-> **Link do Vídeo no YouTube:** [Assista à demonstração do PaperTrail no YouTube]() *(Link da demonstração)*
+> **Link do Vídeo no YouTube:** [Assista à demonstração do PaperTrail no YouTube](https://youtu.be/OBP_lIs_U30)
 
 > *Apresentação completa das 8 telas da aplicação em dispositivo físico, autenticação segura com JWT, consulta paginada ao catálogo com filtros por categoria, esclarecimento de dúvidas com IA contextual com fontes oficiais, criação de preparativo com chave idempotente, manipulação de checklist com atualização de progresso, alternância de tema Claro/Escuro e auditoria do commit na tela Sobre.*
 
